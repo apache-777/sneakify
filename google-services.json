@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "936531687861",
+    "project_id": "sneakify-71a82",
+    "storage_bucket": "sneakify-71a82.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:936531687861:android:bc575bae20641d60d241fc",
+        "android_client_info": {
+          "package_name": "com.example.sneakify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-waWC1MMQzWDig8m7g55Rssa1h_8AVP8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
